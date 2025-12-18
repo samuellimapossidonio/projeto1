@@ -1,0 +1,12 @@
+body{
+    background-color: aqua;
+}
+
+.geral{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0 auto;
+    flex-direction: column;
+}
